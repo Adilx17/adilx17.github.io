@@ -14,3 +14,6 @@ Open the page (for example `community/index.html`), find `No published comments 
 
 ## Custom domain (later)
 Settings → Pages → Custom domain, enter the domain, then add the DNS records GitHub shows at your registrar. GitHub creates a `CNAME` file here automatically. All links on the site start with `/`, so they keep working on the new domain.
+
+## Arabic version
+Arabic pages live under `ar/` with the same structure (for example `ar/health/index.html` is served at `/ar/health`). Every page has an English | العربية switch in the top menu. When you change an English page, change its Arabic twin too.
